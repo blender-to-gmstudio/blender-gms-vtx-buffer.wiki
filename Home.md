@@ -2,6 +2,13 @@ Welcome to the Blender to GM:Studio wiki!\
 \
 This wiki documents the use of the Blender to GM:Studio Vertex Buffer Exporter.
 
+* Download and Installation
+* Exporting
+  * Passthrough format
+  * Dynamic batch
+  * Morph animations
+* Custom vertex formats
+
 ## Download and Installation
 ### Download
 Download the [latest release](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/releases/latest) from the [Releases](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/releases) page.\
@@ -13,7 +20,7 @@ If you already have a version of the add-on installed in Blender then you first 
 ### Installation
 #### Installing the addon
 * In Blender, go to `Edit` > `Preferences`
-* Go to tab `Add-ons` and select `Install from File...`
+* Go to tab `Add-ons` and select `Install...`
 * Select the zip file `blender-gms-vtx-buffer.zip` and confirm
 * Tick the checkbox next to `Import-Export: Export GameMaker:Studio Vertex Buffer` to enable the add-on
 * Click `Save User Settings`
