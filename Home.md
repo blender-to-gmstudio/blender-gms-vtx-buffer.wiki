@@ -36,10 +36,10 @@ To install the presets package:
 * Move `presets.zip` to this directory and unzip the files there.
 * Delete the zip file
 
-#### Using the add-on
-##### From the file browser
+## Using the add-on
+### From the file browser
 Use like any other export add-on in Blender.
-##### From the Python console
+### From the Python console
 Note: this functionality isn't working yet because of a bug with the vertex format.
 ```python
 bpy.ops.export_scene.gms_vtx_buffer(
