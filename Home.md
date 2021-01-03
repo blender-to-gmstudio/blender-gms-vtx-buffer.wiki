@@ -35,3 +35,23 @@ To install the presets package:
 * Create a new directory with the name `export_scene.gms_vtx_buffer`. This is the bl_idname of the operator.
 * Move `presets.zip` to this directory and unzip the files there.
 * Delete the zip file
+
+#### Using the add-on
+##### From the file browser
+Use like any other export add-on in Blender.
+##### From the Python console
+Note: this functionality isn't working yet because of a bug with the vertex format.
+```python
+bpy.ops.export_scene.gms_vtx_buffer(
+    filepath="C:/Users/bart_/Desktop/test.vbx",
+    selection_only=True,
+    vertex_format=[{"name":"","fmt":"fff","int":0,"func":'none',"datapath":[{"name":"","node":'MeshVertex'},{"name":"","node":"co"}]}],
+    reverse_loop=True,
+    export_mesh_data=True,
+    export_json_data=False,
+    export_images=False,
+)
+```
+In the above, note how the vertex format is defined using nested dicts/lists. \
+Every item in the top list corresponds to a single item in the Vertex Format panel in the export window. Which usually maps a single vertex attribute but not always. The `datapath` contains the path to the data. In the example, the `co` member variable of the `MeshVertex` object is looked up and exported. \
+Another important remark: while it is an empty string, the keyword `name` is mandatory.
