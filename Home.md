@@ -40,7 +40,6 @@ To install the presets package:
 ### From the file browser
 Use like any other export add-on in Blender.
 ### From the Python console
-Note: this functionality isn't working yet because of a bug with the vertex format.
 ```python
 bpy.ops.export_scene.gms_vtx_buffer(
     filepath="C:/Users/bart_/Desktop/test.vbx",
