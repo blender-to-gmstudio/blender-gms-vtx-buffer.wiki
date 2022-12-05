@@ -1,4 +1,4 @@
-Welcome to the Blender to GM:Studio wiki!\
+Welcome to the Blender to GameMaker wiki!\
 \
 This wiki documents the use of the Blender to GameMaker Vertex Buffer Exporter.
 
