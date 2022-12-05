@@ -43,6 +43,24 @@ buffer_f32, buffer_f32, buffer_f32, buffer_u8, buffer_u8, buffer_u8, buffer_u8, 
 ## Passthrough with normals
 __TODO__
 
+## Dynamic batch
+
+In this format an additional vertex attribute is added (or an existing free component used) to serve as an index for the "instances", which is a collection of vertices.
+
+__TODO__
+
+## Morphs
+
+This format includes a position and normal attribute with the values of the vertex at the next frame.
+
+__TODO__
+
+## Batched Morphs
+
+This format includes a position and normal attribute with the values of the vertex at the next frame **and** an "instance" index.
+
+__TODO__
+
 ## Tiny format
 __TODO__
 
