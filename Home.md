@@ -2,7 +2,7 @@ Welcome to the Blender to GameMaker wiki!\
 \
 This wiki documents the use of the Blender to GameMaker Vertex Buffer Exporter.
 
-* Download and Installation
+* [Download and Installation](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki#download-and-installation)
 * Using the Add-on
 * Exporting
   * Passthrough format
@@ -40,7 +40,7 @@ To install the presets package:
 
 ## Using the add-on
 ### From the file browser
-Use like any other export add-on in Blender.
+Use like any other export add-on in Blender. For a detailed guide, see [Exporting Models](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki/Exporting-Models).
 ### From the Python console
 ```python
 bpy.ops.export_scene.gms_vtx_buffer(
