@@ -8,12 +8,37 @@ This vertex format is used:
 * For text
 * ...
 
-The value that is written as the z coordinate of the position is equal to: 
+The value that GameMaker writes as the z coordinate of the position is equal to: 
 
 * The depth value of the layer a room instance is on
 * The depth set through a call to [layer_force_draw_depth](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_force_draw_depth.htm) when z depth forcing has been enabled.
 
 The preset file for this format can be found under [`presets/passthrough.py`](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/blob/master/presets/passthrough.py)
+
+### Vertex format definition
+
+#### GML
+
+```gml
+vertex_format_begin();
+vertex_format_add_position_3d();
+vertex_format_add_colour();
+vertex_format_add_textcoord();
+format = vertex_format_end();
+```
+
+#### GLSL
+
+```glsl
+attribute vec3 in_Position;
+attribute vec4 in_Colour;
+attribute vec2 in_TextureCoord;
+```
+#### Buffer Data
+
+```gml
+buffer_f32, buffer_f32, buffer_f32, buffer_u8, buffer_u8, buffer_u8, buffer_u8, buffer_f32, buffer_f32
+```
 
 ## Passthrough with normals
 __TODO__
