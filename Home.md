@@ -13,9 +13,10 @@ This wiki documents the use of the Blender to GM:Studio Vertex Buffer Exporter.
 ### Download
 Download the [latest release](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/releases/latest) from the [Releases](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/releases) page.\
 \
-The file `blender-gms-vtx-buffer.zip` contains all required files for the add-on.\
+The file `blender-gms-vtx-buffer-<version>.zip` contains all required files for the add-on.\
 Additionally, you can download a couple of common and useful export presets in `presets.zip`\
-\
+> __IMPORTANT__ Installing from the `Source code (zip)` file that you find on the release page won't work so make sure to install from the above zip file.
+
 If you already have a version of the add-on installed in Blender then you first need to remove that entirely.
 ### Installation
 #### Installing the addon
