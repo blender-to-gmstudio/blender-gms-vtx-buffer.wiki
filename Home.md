@@ -1,8 +1,9 @@
 Welcome to the Blender to GM:Studio wiki!\
 \
-This wiki documents the use of the Blender to GM:Studio Vertex Buffer Exporter.
+This wiki documents the use of the Blender to GameMaker Vertex Buffer Exporter.
 
 * Download and Installation
+* Using the Add-on
 * Exporting
   * Passthrough format
   * Dynamic batch
