@@ -11,7 +11,7 @@ This vertex format is used:
 The value that GameMaker writes as the z coordinate of the position is equal to: 
 
 * The depth value of the layer a room instance is on
-* The depth set through a call to [layer_force_draw_depth](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_force_draw_depth.htm) when z depth forcing has been enabled.
+* The depth set through a call to [`layer_force_draw_depth`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_force_draw_depth.htm) when z depth forcing has been enabled.
 
 The preset file for this format can be found under [`presets/passthrough.py`](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/blob/master/presets/passthrough.py)
 
