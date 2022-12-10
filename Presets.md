@@ -7,6 +7,7 @@ This exporter supports many possible vertex formats. What it cannot do however i
 > __IMPORTANT__ All presets are configured such that the topdown view in the GameMaker Room Editor corresponds to the topdown (orthographic) view in Blender. Culling is assumed to be counter-clockwise so that drawing these models doesn't interfere with GM's drawing in e.g. the GUI layer.
 
 ## Passthrough
+
 This is the default vertex format used by GameMaker and is described in the manual under [Guide To Primitives And Vertex Building](https://manual.yoyogames.com/Additional_Information/Guide_To_Primitives_And_Vertex_Building.htm).
 
 This vertex format is used: 
@@ -49,7 +50,37 @@ buffer_f32, buffer_f32, buffer_f32, buffer_u8, buffer_u8, buffer_u8, buffer_u8, 
 ```
 
 ## Passthrough with normals
-__TODO__
+
+This is identical to the passthrough format but includes a vertex attribute to store a value for the normal.
+
+The preset file for this format can be found under [`presets/passthrough.py`](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/blob/master/presets/passthrough.py)
+
+### Vertex format definition
+
+#### GML
+
+```gml
+vertex_format_begin();
+vertex_format_add_position_3d();
+vertex_format_add_normal();
+vertex_format_add_colour();
+vertex_format_add_textcoord();
+format = vertex_format_end();
+```
+
+#### GLSL
+
+```glsl
+attribute vec3 in_Position;
+attribute vec3 in_Normal;
+attribute vec4 in_Colour;
+attribute vec2 in_TextureCoord;
+```
+#### Buffer Data
+
+```gml
+buffer_f32, buffer_f32, buffer_f32, buffer_f32, buffer_f32, buffer_f32, buffer_u8, buffer_u8, buffer_u8, buffer_u8, buffer_f32, buffer_f32
+```
 
 ## Dynamic batch
 
