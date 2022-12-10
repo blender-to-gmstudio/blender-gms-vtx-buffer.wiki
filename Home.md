@@ -53,6 +53,7 @@ bpy.ops.export_scene.gms_vtx_buffer(
     export_images=False,
 )
 ```
-In the above, note how the vertex format is defined using nested dicts/lists. \
-Every item in the top list corresponds to a single item in the Vertex Format panel in the export window. Which usually maps a single vertex attribute but not always. The `datapath` contains the path to the data. In the example, the `co` member variable of the `MeshVertex` object is looked up and exported. \
-Another important remark: while it is an empty string, the keyword `name` is mandatory.
+In the above code, note how the vertex format is defined using nested dicts/lists. \
+Every item in the top list corresponds to a single item in the Vertex Format panel in the export window. Which *usually* maps to a single vertex attribute but not always. The `datapath` contains the path to the data. In the example, the `co` member variable of the `MeshVertex` object is looked up and exported.
+
+> __IMPORTANT__ While it is an empty string, the keyword `name` is mandatory. The keyword `args` also must be passed to every item of the vertex format.
