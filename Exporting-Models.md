@@ -1,6 +1,6 @@
 This page will attempt to give a quick overview of how to export models using the exporter.
 
-## Selecting Objects
+## Determining the selection to export
 
 __TODO__
 
