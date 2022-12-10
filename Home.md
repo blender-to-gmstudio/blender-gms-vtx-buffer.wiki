@@ -41,7 +41,7 @@ To install the presets package:
 ## Using the add-on
 ### From the file browser
 Use like any other export add-on in Blender. For a detailed guide, see [Exporting Models](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki/Exporting-Models).
-### From the Python console
+### From Python Console or Script
 ```python
 bpy.ops.export_scene.gms_vtx_buffer(
     filepath="C:/Users/bart_/Desktop/test.vbx",
@@ -53,7 +53,10 @@ bpy.ops.export_scene.gms_vtx_buffer(
     export_images=False,
 )
 ```
-In the above code, note how the vertex format is defined using nested dicts/lists. \
-Every item in the top list corresponds to a single item in the Vertex Format panel in the export window. Which *usually* maps to a single vertex attribute but not always. The `datapath` contains the path to the data. In the example, the `co` member variable of the `MeshVertex` object is looked up and exported.
+In the above code, note how the vertex format is defined using nested dicts/lists.
 
 > __IMPORTANT__ While it is an empty string, the keyword `name` is mandatory. The keyword `args` also must be passed to every item of the vertex format.
+
+Every item in the top list corresponds to a single item in the Vertex Format panel in the export window. Which *usually* maps to a single vertex attribute but not always. The `datapath` contains the path to the data. In the example, the `co` member variable of the `MeshVertex` object is looked up and exported.
+
+> __Note__ Enable [Python Tooltips](https://docs.blender.org/manual/en/latest/editors/preferences/interface.html#prefs-interface-tooltips-python) to get these names when hovering over elements in the Blender UI.
