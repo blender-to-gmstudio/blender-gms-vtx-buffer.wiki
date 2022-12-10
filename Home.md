@@ -46,7 +46,7 @@ Use like any other export add-on in Blender. For a detailed guide, see [Exportin
 bpy.ops.export_scene.gms_vtx_buffer(
     filepath="C:/Users/bart_/Desktop/test.vbx",
     selection_only=True,
-    vertex_format=[{"name":"","fmt":"fff","int":0,"func":'none',"datapath":[{"name":"","node":'MeshVertex'},{"name":"","node":"co"}]}],
+    vertex_format=[{"name":"","datapath":[{"name":"","node":'MeshVertex'},{"name":"","node":'co'}],"fmt":"fff","int":0,"func":'none',"args":''}],
     reverse_loop=True,
     export_mesh_data=True,
     export_json_data=False,
