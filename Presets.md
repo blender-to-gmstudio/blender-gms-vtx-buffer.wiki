@@ -1,5 +1,11 @@
 # Presets for common vertex formats
 
+For different situations you'll need different vertex formats.
+
+This exporter supports many possible vertex formats. What it cannot do however is include skeletal animation data in the vertex format as that isn't exported.
+
+> __IMPORTANT__ All presets are configured such that the topdown view in the GameMaker Room Editor corresponds to the topdown (orthographic) view in Blender.
+
 ## Passthrough
 This is the default vertex format used by GameMaker and is described in the manual under [Guide To Primitives And Vertex Building](https://manual.yoyogames.com/Additional_Information/Guide_To_Primitives_And_Vertex_Building.htm).
 
