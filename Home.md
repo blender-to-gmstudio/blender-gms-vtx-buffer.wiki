@@ -5,6 +5,7 @@ This wiki documents the use of the Blender to GameMaker Vertex Buffer Exporter.
 * [Download and Installation](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki#download-and-installation)
 * [Using the Add-on](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki#using-the-add-on)
   * [Exporting Models](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki/Exporting-Models)
+  * [Importing in GameMaker](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki/Importing-in-GameMaker)
 * [Common Vertex Formats](https://github.com/blender-to-gmstudio/blender-gms-vtx-buffer/wiki/Presets)
   * [Passthrough](Presets#Passthrough)
   * [Passthrough with normals](Presets#Passthrough-with-normals)
