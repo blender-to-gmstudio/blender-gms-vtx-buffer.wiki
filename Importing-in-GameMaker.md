@@ -1,3 +1,7 @@
+## Example Project
+__TODO__
+
+## Importing
 Below is a very simple script that defines a function `model_load` with which the files can be loaded into a vertex buffer, ready to be drawn: 
 
 ```gml
