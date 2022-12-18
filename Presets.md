@@ -2,7 +2,7 @@
 
 For different situations you'll need different vertex formats.
 
-This exporter supports many possible vertex formats. What it cannot do however is include skeletal animation data in the vertex format as that isn't exported (for that you could use the [Blender to SMF](https://github.com/blender-to-gmstudio/blender-to-smf) exporter.
+This exporter supports many possible vertex formats. What it cannot do however is include skeletal animation data in the vertex format as that isn't exported (for that you could use the [Blender to SMF](https://github.com/blender-to-gmstudio/blender-to-smf) exporter).
 
 > __IMPORTANT__ All presets are configured such that the topdown view in the GameMaker Room Editor corresponds to the topdown (orthographic) view in Blender. Culling is assumed to be counter-clockwise so that drawing these models doesn't interfere with GM's drawing in e.g. the GUI layer.
 
