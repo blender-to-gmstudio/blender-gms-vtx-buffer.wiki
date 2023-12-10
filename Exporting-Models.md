@@ -2,7 +2,17 @@ This page will attempt to give a quick overview of how to export models using th
 
 ## Determining the selection to export
 
-__TODO__
+Select all objects that you want to export: 
+
+[[images/making_selection.png]]
+
+All objects can be selected, though only mesh-like objects will be exported. Mesh-like objects are: 
+
+* Meshes
+* Curves
+* Surfaces
+* Font
+* Metaballs
 
 ## Export Panel
 
@@ -20,21 +30,28 @@ The `Add` button adds a new property to export as part of the vertex format.
 
 Every line contains six different columns: 
 
-* The leftmost dropdown allows you to select the source for the data. This can be the vertex, the face, the material, the uv or another property in the list.
-* The one next to it contains the properties at that source and is updated dynamically. Some types of properties are filtered out, such as strings and enums.
-* `Fmt` defines the format to be written for this property, the full list for that can be found under [Format Characters](https://docs.python.org/3/library/struct.html#format-characters) in the Python docs. The add-on automatically tries to determine this, based on the metadata of the property in Blender. When one or more asterisks `*` are shown it means the add-on doesn't know what type to make of it. You can override this string yourself, in which case the following format characters might be useful: 
+* The leftmost dropdowns next to `Source` allow you to select the source for the data and the property to look up. The source can be the vertex, the face, the material, the uv or another property in the list, the property can be any exportable property of the source, e.g. the vertex's location, the material's diffuse color, the principled BSDF shader's (default) base color, etc.
+* The fields next to `Output` define the pre-processing function that is executed on the value of the property. After that, the returned value is formatted according to the format string. The full list of characters can be found under [Format Characters](https://docs.python.org/3/library/struct.html#format-characters) in the Python docs. The add-on automatically tries to determine a format, based on the metadata of the property in Blender. When one or more asterisks `*` are shown it means the add-on doesn't know what type to make of it. You can override this string yourself, in which case the following format characters might be useful: 
   * `f`: a single 32 bit float
   * `i`: a single signed int (32 bit)
   * `B`: an unsigned byte (for e.g. color components)
-* The dropdown to the right of the format, `Func`, allows you to select a "pre-processing" function before the value is converted to binary format.
 * The `Args` field allows you to pass in a mapping of input value to output value and access that in the pre-processing function. So this allows you to arbitrarily map values to other values.
-* The `Int` input can be changed from 0 to 1 and is the number of frames to go back when exporting multiple frames. It basically means "take the value of this property at index [frame-i]" and allows for interpolation of properties for e.g. morph animations or batched morph animations.
+* The `Frame` input can be changed from 0 to 1 and is the number of frames to go back when exporting multiple frames. It basically means "take the value of this property at index [frame-i]" and allows for interpolation of properties for e.g. morph animations or batched morph animations.
+* The [-] button on the right removes the line from the vertex format.
 
-> __NOTE__ The exporter doesn't support getting properties of materials' [Shader Nodes](https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html).
+> __NOTE__ The exporter has basic support for getting material properties of ' [Shader Nodes](https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html).
 
 ### Pre-processing function and format example
 
-__TODO__
+The exporter comes with a couple of built-in pre-processing functions. All of these are defined in a file `conversions.py` in the directory: 
+
+> %APPDATA%\Blender Foundation\Blender\3.4\scripts\presets\operator\export_scene.gms_vtx_buffer\
+
+You can add your own functions in this file. After restarting Blender they can be selected in the dropdown.
+
+### Shader Node Properties
+
+
 
 ## Export Object Data
 
