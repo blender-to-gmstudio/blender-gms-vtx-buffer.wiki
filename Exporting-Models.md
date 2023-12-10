@@ -51,6 +51,7 @@ You can add your own functions in this file. After restarting Blender they can b
 
 ### Shader Node Properties
 
+[[images/shader_nodes_setup.png]]
 
 
 ## Export Object Data
