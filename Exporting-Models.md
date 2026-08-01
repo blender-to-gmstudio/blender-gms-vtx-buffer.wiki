@@ -72,4 +72,4 @@ Check this option to reverse the winding order of the vertices, i.e. the order i
 
 ## Extras
 
-Exporting images currently isn't supported anymore. This used to work in Blender versions before 2.79 where texture images where linked directly to materials. More recent versions of Blender use Shader Nodes for the materials, where texture images are an input node in the shader node tree. So as it stands now, this option is best left unchecked (the [Blender to SMF exporter](https://github.com/blender-to-gmstudio/blender-to-smf) does however properly export texture images that are linked via shaders).
+Exporting images currently isn't supported anymore. This used to work in Blender versions before 2.79 where texture images where linked directly to materials. More recent versions of Blender use Shader Nodes for the materials, where texture images are an input node in the shader node tree. So as it stands now, this option is best left unchecked (the [Blender to SMF exporter](https://github.com/blender-to-gmstudio/blender-to-smf) does, however, properly export texture images that are linked via shaders).
