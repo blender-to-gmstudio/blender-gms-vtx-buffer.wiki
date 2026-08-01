@@ -102,9 +102,3 @@ __TODO__
 
 ## Tiny format
 __TODO__
-
-## BBMOD_Mesh
-__TODO__ See if this is possible.
-
-## SMF (basic meshes, e.g. mBuff)
-__TODO__ See if this is possible.
